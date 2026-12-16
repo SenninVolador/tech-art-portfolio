@@ -1,5 +1,65 @@
 [
   {
+    "title": "Dissolve Death: burning down to ash",
+    "category": "vfx",
+    "tags": [
+      "UE5.8",
+      "Niagara",
+      "Materials",
+      "Flipbooks"
+    ],
+    "size": "large",
+    "description": "A talisman hits a character and a burn front spreads from the chest until the body breaks into embers and falls as ash.<div><br>The front is driven by one Material Parameter Collection and measured on the pre-skinned pose, so the material and the Niagara kill volumes always agree. Sparks, embers, flakes and chunks are spawned on the skeletal mesh; the flames and soot are 8x8 flipbooks baked from Blender smoke sims; the ash pile is a mesh with scale keys plus a burn-mark decal.</div><div><br>Two colour palettes (A and B) on the same timing. The breakdown shows each layer on its own, with no sanctuary around it. Built only with Niagara modules and material nodes, no code of my own.</div>",
+    "thumbnail": "assets/uploads/fx3/fx05_thumb.jpg",
+    "gallery": [
+      {
+        "type": "video",
+        "src": "assets/uploads/fx3/fx05_final_A.mp4",
+        "label": "A · Ember"
+      },
+      {
+        "type": "video",
+        "src": "assets/uploads/fx3/fx05_final_B.mp4",
+        "label": "B · Black Flame"
+      },
+      {
+        "type": "video",
+        "src": "assets/uploads/fx3/fx05_breakdown.mp4",
+        "label": "Breakdown"
+      }
+    ]
+  },
+  {
+    "title": "Ultimate Beam: charged ray attack",
+    "category": "vfx",
+    "tags": [
+      "UE5.8",
+      "Niagara",
+      "Materials",
+      "Decals"
+    ],
+    "size": "large",
+    "description": "A charged beam attack seen from a fixed action-RPG camera: the charge gathers in the hands, the beam fires across the courtyard, and the impact throws debris and smoke while the trench it carved glows and fades.<div><br>The beam body is a tapered tube mesh with a two-layer strand material; the hands, the tip, the impact, the debris and the smoke are separate Niagara systems with their own flipbooks; the trench is a decal lit by a few animated lights.</div><div><br>Two palettes: Holy Gold (A) and Violet Storm (B). The breakdown adds the layers one by one, with no stage around them. Built only with Niagara modules and material nodes, no code of my own.</div>",
+    "thumbnail": "assets/uploads/fx3/fx04_thumb.jpg",
+    "gallery": [
+      {
+        "type": "video",
+        "src": "assets/uploads/fx3/fx04_final_A.mp4",
+        "label": "Holy Gold"
+      },
+      {
+        "type": "video",
+        "src": "assets/uploads/fx3/fx04_final_B.mp4",
+        "label": "Violet Storm"
+      },
+      {
+        "type": "video",
+        "src": "assets/uploads/fx3/fx04_breakdown.mp4",
+        "label": "Breakdown"
+      }
+    ]
+  },
+  {
     "title": "ChaosWallFX: bullet-damaged concrete wall",
     "category": "vfx",
     "tags": [

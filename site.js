@@ -20,7 +20,7 @@
     // --- Hover previews on project cards (devices with a real hover only) ---
     if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches || !wide) return;
     var previews = {};
-    fetch('assets/projects.json?v=13').then(function (r) { return r.json(); }).then(function (list) {
+    fetch('assets/projects.json?v=14').then(function (r) { return r.json(); }).then(function (list) {
         list.forEach(function (proj) {
             var v = (proj.gallery || []).filter(function (g) { return g.type === 'video' && /^assets\//.test(g.src); })[0];
             if (v) previews[proj.title] = v.src;
