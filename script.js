@@ -35,7 +35,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // --- 1. Fetch Settings First, then Projects ---
     const fetchPromises = [
         fetch('assets/settings.json?v=13').then(r => r.json()),
-        fetch('assets/projects.json?v=14').then(r => r.json())
+        fetch('assets/projects.json?v=15').then(r => r.json())
     ];
 
     if (isClassifiedUnlocked) {
